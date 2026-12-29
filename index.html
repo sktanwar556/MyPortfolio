@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alka Tanwar — aspiring DevOps and Cloud Computing professional.">
+  <title>Alka Tanwar | DevOps & Cloud Computing</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #17243a;
+  --muted: #637087;
+  --blue: #2457d6;
+  --blue-dark: #183f9e;
+  --pale: #f3f6fb;
+  --line: #e3e9f2;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; text-decoration: none; }
+.container { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+.narrow { max-width: 790px; }
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255,255,255,.94);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { font: 800 1.25rem 'Manrope', sans-serif; letter-spacing: -.5px; }
+.brand span, .hero h1 span { color: var(--blue); }
+.nav-links { display: flex; align-items: center; gap: 28px; color: #536078; font-size: .92rem; }
+.nav-links a:hover, .quick-links a:hover { color: var(--blue); }
+.nav-cta { padding: 9px 17px; border: 1px solid #cbd7f3; border-radius: 8px; color: var(--blue); }
+.hero { display: grid; grid-template-columns: 1.35fr .8fr; align-items: center; gap: 70px; padding-top: 105px; padding-bottom: 112px; }
+.eyebrow { color: var(--blue); font-size: .73rem; font-weight: 700; letter-spacing: 2px; margin: 0 0 15px; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: 'Manrope', sans-serif; line-height: 1.2; }
+.hero h1 { font-size: clamp(2.7rem, 6vw, 4.5rem); letter-spacing: -2.8px; margin-bottom: 15px; }
+.hero h2 { font-size: clamp(1.25rem, 2.4vw, 1.7rem); font-weight: 600; max-width: 610px; margin-bottom: 18px; }
+.intro, .section-text { color: var(--muted); max-width: 650px; font-size: 1.04rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 47px; padding: 11px 18px; border-radius: 8px; font-size: .9rem; font-weight: 700; transition: .2s ease; }
+.button:hover { transform: translateY(-2px); }
+.primary { color: white; background: var(--blue); box-shadow: 0 8px 20px rgba(36,87,214,.16); }
+.primary:hover { background: var(--blue-dark); }
+.secondary { color: var(--ink); border: 1px solid #d7dfeb; background: white; }
+.quick-links { display: flex; gap: 24px; margin-top: 26px; color: var(--muted); font-size: .9rem; font-weight: 600; }
+.hero-card { padding: 34px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, #fff, #f5f8ff); box-shadow: 0 22px 60px rgba(31,54,91,.08); }
+.initials { display: grid; place-items: center; width: 68px; height: 68px; margin-bottom: 28px; border-radius: 18px; color: white; background: var(--blue); font: 800 1.5rem 'Manrope', sans-serif; }
+.card-label { color: var(--muted); font-size: .7rem; letter-spacing: 1.6px; font-weight: 700; }
+.hero-card ul { padding-left: 19px; margin: 14px 0 26px; }
+.hero-card li { margin: 9px 0; }
+.status { display: flex; align-items: center; gap: 9px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+.status i { width: 8px; height: 8px; border-radius: 50%; background: #22a06b; }
+.section { padding-top: 90px; padding-bottom: 95px; }
+.soft-section { background: var(--pale); }
+.section h2 { font-size: clamp(2rem, 4vw, 2.7rem); letter-spacing: -1.3px; margin-bottom: 18px; }
+.skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; margin-top: 35px; }
+.skill-card, .project-card { background: white; border: 1px solid var(--line); border-radius: 13px; padding: 25px; }
+.skill-number { color: var(--blue); font-size: .75rem; font-weight: 700; }
+.skill-card h3, .project-card h3 { margin: 13px 0 9px; font-size: 1.15rem; }
+.skill-card p, .project-card p { color: var(--muted); font-size: .91rem; margin-bottom: 0; }
+.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+.project-card { padding: 26px; }
+.project-top { display: flex; justify-content: space-between; color: var(--blue); font-size: .68rem; font-weight: 700; letter-spacing: 1px; }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+.tags span { padding: 5px 9px; border-radius: 5px; color: #4c5d7b; background: #eef3fc; font-size: .7rem; font-weight: 600; }
+.education-list { margin-top: 30px; border-top: 1px solid var(--line); }
+.education-item { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.education-item h3 { margin-bottom: 5px; font-size: 1.05rem; }
+.education-item p { color: var(--muted); margin: 0; font-size: .9rem; }
+.education-item > span { color: var(--muted); font-size: .87rem; text-align: right; }
+.contact-panel { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.contact-links { display: flex; flex-direction: column; align-items: stretch; gap: 11px; min-width: 235px; }
+.footer { border-top: 1px solid var(--line); padding: 20px 0; color: var(--muted); font-size: .8rem; }
+.footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+
+@media (max-width: 800px) {
+  .nav { align-items: flex-start; flex-direction: column; padding: 16px 0; gap: 12px; }
+  .nav-links { width: 100%; gap: 17px; overflow-x: auto; padding-bottom: 3px; font-size: .82rem; }
+  .nav-cta { padding: 5px 11px; }
+  .hero { grid-template-columns: 1fr; gap: 38px; padding-top: 70px; padding-bottom: 75px; }
+  .hero-card { max-width: 500px; }
+  .skill-grid, .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-panel { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 540px) {
+  .container { width: min(100% - 32px, 1120px); }
+  .section { padding-top: 68px; padding-bottom: 70px; }
+  .skill-grid, .project-grid { grid-template-columns: 1fr; }
+  .education-item { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .education-item > span { text-align: left; }
+  .footer-inner { flex-direction: column; gap: 4px; }
+  .hero h1 { letter-spacing: -1.8px; }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Alka Tanwar<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ASPIRING DEVOPS & CLOUD PROFESSIONAL</p>
+        <h1>Hi, I'm <span>Alka Tanwar.</span></h1>
+        <h2>Building my foundation in IT, Cloud and DevOps.</h2>
+        <p class="intro">
+          B.Sc. Biotechnology graduate transitioning into IT. Currently developing
+          practical skills in computer networking, Linux, AWS and DevOps fundamentals.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="Alka_Tanwar_Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+        </div>
+        <div class="quick-links">
+          <a href="https://github.com/sktanwar556" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="mailto:sk.tanwar556@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="initials">AT</div>
+        <p class="card-label">CURRENT LEARNING FOCUS</p>
+        <ul>
+          <li>Networking fundamentals</li>
+          <li>Linux administration</li>
+          <li>AWS cloud services</li>
+          <li>Git and GitHub</li>
+        </ul>
+        <span class="status"><i></i> Open to entry-level learning opportunities</span>
+      </aside>
+    </section>
+
+    <section class="section soft-section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Curious, consistent and ready to learn.</h2>
+        <p class="section-text">
+          I have completed my B.Sc. Biotechnology examinations and am working towards
+          starting my career in the IT field. My current learning path includes
+          networking, Linux, AWS cloud services and DevOps tools. I enjoy understanding
+          how systems work and strengthening my knowledge through practical exercises.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2>Technical skills</h2>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Networking</h3><p>CCNA fundamentals, IP addressing, routing, switching and network troubleshooting concepts.</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Linux</h3><p>Linux command line, file management, permissions and basic server administration.</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>AWS</h3><p>Learning EC2, S3, VPC, IAM, security groups, load balancing and auto scaling.</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Git & GitHub</h3><p>Repositories, commits, branches, cloning, pull/push and GitHub Pages.</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><h3>Web basics</h3><p>HTML and CSS for creating simple, responsive static websites.</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><h3>Productivity</h3><p>Basic MS Word, MS Excel and documentation skills.</p></article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">PRACTICE & HANDS-ON LEARNING</p>
+        <h2>Projects and labs</h2>
+        <p class="section-text">These are learning projects and practice labs, not professional work experience.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top"><span>AWS / LINUX</span><span>01</span></div>
+            <h3>EC2 Web Server Practice</h3>
+            <p>Practised launching an Ubuntu EC2 instance and setting up a web server using Apache. Explored access rules and HTTP connectivity.</p>
+            <div class="tags"><span>AWS EC2</span><span>Ubuntu</span><span>Apache</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span>NETWORKING</span><span>02</span></div>
+            <h3>Networking Practice Labs</h3>
+            <p>Worked on Packet Tracer exercises covering router connectivity, IP addressing, static routing and networking fundamentals.</p>
+            <div class="tags"><span>CCNA</span><span>Packet Tracer</span><span>Routing</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span>WEB / GITHUB</span><span>03</span></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>Created a responsive portfolio using HTML and CSS and prepared it for publishing with GitHub Pages.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">EDUCATION</p>
+      <h2>Academic background</h2>
+      <div class="education-list">
+        <article class="education-item">
+          <div><h3>Bachelor of Science — Biotechnology</h3><p>MDU Rohtak</p></div>
+          <span>Final-year examinations completed</span>
+        </article>
+        <article class="education-item">
+          <div><h3>Class XII</h3><p>Haryana Board (BSEH)</p></div>
+          <span>84%</span>
+        </article>
+        <article class="education-item">
+          <div><h3>Class X</h3><p>Haryana Board (BSEH)</p></div>
+          <span>100%</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="contact">
+      <div class="container contact-panel">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Let's connect.</h2>
+          <p class="section-text">For professional communication or entry-level opportunities, feel free to contact me by email or GitHub.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:sk.tanwar556@gmail.com">sk.tanwar556@gmail.com</a>
+          <a class="button secondary" href="https://github.com/sktanwar556" target="_blank" rel="noopener">GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Alka Tanwar</span>
+      <span>Designed with HTML & CSS</span>
+    </div>
+  </footer>
+</body>
+</html>
